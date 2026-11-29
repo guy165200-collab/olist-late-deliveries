@@ -2,7 +2,7 @@
 
 **SQL (BigQuery) · Excel (charts, what-if model) · E-commerce operations · Real data (96K orders)**
 
-> **▶ [Open the live workbook in your browser](PASTE-GOOGLE-SHEETS-LINK-HERE)** (Google Sheets, view only, no download). Start from the *Summary* sheet. To play with the *Scenario* model, use File → Make a copy.
+> **▶ [Open the live workbook in your browser](https://docs.google.com/spreadsheets/d/1jif988AvFmTuMc_A8F3SbXxHus81cXXqj7oToxCwXEg/edit?usp=sharing)** (Google Sheets, view only, no download). Start from the *Summary* sheet. To play with the *Scenario* model, use File → Make a copy.
 
 ## 1. The business problem
 
@@ -25,7 +25,7 @@ Only **6.8% of orders arrive after the date promised at checkout**, but those or
 
 ![2 fixable causes = 29% of orders but 60% of late deliveries](images/late_delivery_causes.png)
 
-**Open the analysis:** [Live workbook (Google Sheets)](PASTE-GOOGLE-SHEETS-LINK-HERE) · [Excel file](excel/Olist_Late_Deliveries.xlsx) (download) · [SQL queries](sql/)
+**Open the analysis:** [Live workbook (Google Sheets)](https://docs.google.com/spreadsheets/d/1jif988AvFmTuMc_A8F3SbXxHus81cXXqj7oToxCwXEg/edit?usp=sharing) · [Excel file](excel/Olist_Late_Deliveries.xlsx) (download) · [SQL queries](sql/)
 
 ## Table of contents
 
@@ -152,7 +152,7 @@ Each SQL file answers one business question and starts with a comment explaining
 ```
 olist-late-deliveries/
 ├── README.md
-├── data/        8 CSV files (the tables above)
+├── Data/        8 CSV files (the tables above)
 ├── sql/         8 SQL files, run in order 00 → 07
 ├── excel/       Olist_Late_Deliveries.xlsx
 └── images/      chart used in this README (screenshot of the 07 Impact chart in Excel)
@@ -160,7 +160,7 @@ olist-late-deliveries/
 
 **Run the SQL in BigQuery (no installation, free sandbox):**
 1. Open [BigQuery](https://console.cloud.google.com/bigquery) and create a dataset named `olist`.
-2. For each CSV in `data/`: *Create table → Upload*, choose the file, name the table like the file (e.g. `orders`), and tick **Auto detect** for the schema.
+2. For each CSV in `Data/`: *Create table → Upload*, choose the file, name the table like the file (e.g. `orders`), and tick **Auto detect** for the schema.
 3. Open any file from `sql/`, paste it into the query editor and click **Run**.
 
 4. Under the results, click **Save results → CSV (local file)**. Files with several queries (`00`, `02`, `04`): select one query with the mouse and click **Run** to run only that part, then save it.
